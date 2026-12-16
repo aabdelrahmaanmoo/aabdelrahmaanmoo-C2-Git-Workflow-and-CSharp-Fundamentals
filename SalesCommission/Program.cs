@@ -52,7 +52,7 @@ if (isValid)
     const decimal ReturnRateThreshold = 10m;
     const decimal CommissionPenaltyRate = 0.50m;
 
-    const decimal BonusAmount = 2000m;
+    const decimal BonusAmount = 3000m;
     const decimal BonusReturnRateThreshold = 5m;
 
     // ========== CALCULATIONS ==========
