@@ -94,6 +94,12 @@ if (isValid)
     Console.WriteLine($"{"Net Sales:",-24}{netSales:N2} EGP");
     Console.WriteLine($"{"Monthly Target:",-24}{monthlyTarget:N2} EGP");
     Console.WriteLine($"{"Target Achievement:",-24}{targetAchievement:F2}%");
+    Console.WriteLine();
+    Console.WriteLine($"{"Return Rate:",-24}{returnRate:F2}%");
+    Console.WriteLine($"{"Commission Rate:",-24}{commissionRate:P2}");
+    Console.WriteLine($"{"Original Commission:",-24}{originalCommission:N2} EGP");
+    Console.WriteLine($"{"Commission Deduction:",-24}{commissionDeduction:N2} EGP");
+    Console.WriteLine($"{"Final Commission:",-24}{finalCommission:N2} EGP");
 }
 else
 {
