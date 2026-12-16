@@ -1,2 +1,11 @@
-# aabdelrahmaanmoo-C2-Git-Workflow-and-CSharp-Fundamentals
-Assignment repo for assignment/1-16 ([C2] Git Workflow and CSharp Fundamentals)
+# Sales Commission Calculator
+
+A C# console application that calculates employee sales commissions, return penalties, performance bonuses, and final monthly compensation based on predefined business rules.
+
+## How to Run
+
+Requires .NET 10 SDK.
+
+Run the following command from the repository root:
+
+`dotnet run --project SalesCommission`
