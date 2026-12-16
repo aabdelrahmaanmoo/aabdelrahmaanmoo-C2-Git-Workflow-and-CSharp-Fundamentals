@@ -88,6 +88,12 @@ if (isValid)
 
     Console.WriteLine($"{"Employee Name:",-24}{employeeName}");
     Console.WriteLine($"{"Basic Salary:",-24}{basicSalary:N2} EGP");
+    Console.WriteLine();
+    Console.WriteLine($"{"Gross Sales:",-24}{grossSales:N2} EGP");
+    Console.WriteLine($"{"Returned Products:",-24}{returnedProducts:N2} EGP");
+    Console.WriteLine($"{"Net Sales:",-24}{netSales:N2} EGP");
+    Console.WriteLine($"{"Monthly Target:",-24}{monthlyTarget:N2} EGP");
+    Console.WriteLine($"{"Target Achievement:",-24}{targetAchievement:F2}%");
 }
 else
 {
