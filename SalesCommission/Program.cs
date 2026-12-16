@@ -49,6 +49,9 @@ if (isValid)
     const decimal TargetAchievedCommissionRate = 0.05m;
     const decimal OutstandingCommissionRate = 0.08m;
 
+    const decimal ReturnRateThreshold = 10m;
+    const decimal CommissionPenaltyRate = 0.50m;
+
     // ========== CALCULATIONS ==========
     decimal netSales = grossSales - returnedProducts;
     decimal targetAchievement = (netSales / monthlyTarget) * 100m;
@@ -67,6 +70,15 @@ if (isValid)
         commissionRate = OutstandingCommissionRate;
 
     decimal originalCommission = netSales * commissionRate;
+
+    decimal returnRate = (returnedProducts / grossSales) * 100m;
+
+    decimal commissionDeduction = 0m;
+
+    if (returnRate > ReturnRateThreshold)
+        commissionDeduction = originalCommission * CommissionPenaltyRate;
+
+    decimal finalCommission = originalCommission - commissionDeduction;
 
 
     // ========== REPORT ==========
