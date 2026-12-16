@@ -120,6 +120,18 @@ if (isValid)
     Console.WriteLine($"{"Performance Bonus:",-24}{performanceBonus:N2} EGP");
     Console.WriteLine();
     Console.WriteLine($"{"Final Compensation:",-24}{finalCompensation:N2} EGP");
+    string performanceStatus;
+
+    if (targetAchievement >= OutstandingThreshold)
+        performanceStatus = "Outstanding";
+    else if (targetAchievement >= TargetAchievedThreshold)
+        performanceStatus = "Target Achieved";
+    else if (targetAchievement >= BelowTargetThreshold)
+        performanceStatus = "Below Target";
+    else
+        performanceStatus = "Needs Improvement";
+
+    Console.WriteLine($"{"Performance Status:",-24}{performanceStatus}");
 }
 else
 {
