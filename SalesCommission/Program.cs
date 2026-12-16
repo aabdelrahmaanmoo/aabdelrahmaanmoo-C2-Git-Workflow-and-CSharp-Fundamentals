@@ -52,6 +52,9 @@ if (isValid)
     const decimal ReturnRateThreshold = 10m;
     const decimal CommissionPenaltyRate = 0.50m;
 
+    const decimal BonusAmount = 2000m;
+    const decimal BonusReturnRateThreshold = 5m;
+
     // ========== CALCULATIONS ==========
     decimal netSales = grossSales - returnedProducts;
     decimal targetAchievement = (netSales / monthlyTarget) * 100m;
@@ -85,6 +88,15 @@ if (isValid)
 
     decimal finalCommission = originalCommission - commissionDeduction;
 
+    decimal performanceBonus = 0m;
+
+    if (targetAchievement >= OutstandingThreshold &&
+        returnRate <= BonusReturnRateThreshold)
+    {
+        performanceBonus = BonusAmount;
+    }
+
+    decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
 
     // ========== REPORT ==========
     Console.WriteLine("============================================");
@@ -105,10 +117,11 @@ if (isValid)
     Console.WriteLine($"{"Original Commission:",-24}{originalCommission:N2} EGP");
     Console.WriteLine($"{"Commission Deduction:",-24}{commissionDeduction:N2} EGP");
     Console.WriteLine($"{"Final Commission:",-24}{finalCommission:N2} EGP");
+    Console.WriteLine($"{"Performance Bonus:",-24}{performanceBonus:N2} EGP");
+    Console.WriteLine();
+    Console.WriteLine($"{"Final Compensation:",-24}{finalCompensation:N2} EGP");
 }
 else
 {
     Console.WriteLine(errorMessage);
 }
-
-
