@@ -82,8 +82,12 @@ if (isValid)
 
 
     // ========== REPORT ==========
-    Console.WriteLine($"Employee: {employeeName}");
-    Console.WriteLine($"Net Sales: {netSales}");
+    Console.WriteLine("============================================");
+    Console.WriteLine("                SALES REPORT");
+    Console.WriteLine("============================================");
+
+    Console.WriteLine($"{"Employee Name:",-24}{employeeName}");
+    Console.WriteLine($"{"Basic Salary:",-24}{basicSalary:N2} EGP");
 }
 else
 {
