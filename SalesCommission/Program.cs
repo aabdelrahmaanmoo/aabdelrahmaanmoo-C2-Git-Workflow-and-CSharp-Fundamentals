@@ -100,7 +100,7 @@ if (isValid)
 
     // ========== REPORT ==========
     Console.WriteLine("============================================");
-    Console.WriteLine("                SALES REPORT");
+    Console.WriteLine("        MONTHLY COMPENSATION REPORT");
     Console.WriteLine("============================================");
 
     Console.WriteLine($"{"Employee Name:",-24}{employeeName}");
