@@ -1,0 +1,12 @@
+# .NET build outputs
+bin/
+obj/
+
+# JetBrains Rider
+.idea/
+
+# Visual Studio
+.vs/
+
+# VS Code
+.vscode/
