@@ -61,16 +61,21 @@ if (isValid)
     decimal commissionRate;
 
     if (targetAchievement < BelowTargetThreshold)
+    {
         commissionRate = NoCommissionRate;
-
+    }
     else if (targetAchievement < TargetAchievedThreshold)
+    {
         commissionRate = BelowTargetCommissionRate;
-
+    }
     else if (targetAchievement < OutstandingThreshold)
+    {
         commissionRate = TargetAchievedCommissionRate;
-
+    }
     else
+    {
         commissionRate = OutstandingCommissionRate;
+    }
 
     decimal originalCommission = netSales * commissionRate;
 
@@ -84,14 +89,15 @@ if (isValid)
     decimal commissionDeduction = 0m;
 
     if (returnRate > ReturnRateThreshold)
+    {
         commissionDeduction = originalCommission * CommissionPenaltyRate;
+    }
 
     decimal finalCommission = originalCommission - commissionDeduction;
 
     decimal performanceBonus = 0m;
 
-    if (targetAchievement >= OutstandingThreshold &&
-        returnRate <= BonusReturnRateThreshold)
+    if (targetAchievement >= OutstandingThreshold && returnRate <= BonusReturnRateThreshold)
     {
         performanceBonus = BonusAmount;
     }
@@ -123,13 +129,21 @@ if (isValid)
     string performanceStatus;
 
     if (targetAchievement >= OutstandingThreshold)
+    {
         performanceStatus = "Outstanding";
+    }
     else if (targetAchievement >= TargetAchievedThreshold)
+    {
         performanceStatus = "Target Achieved";
+    }
     else if (targetAchievement >= BelowTargetThreshold)
+    {
         performanceStatus = "Below Target";
+    }
     else
+    {
         performanceStatus = "Needs Improvement";
+    }
 
     Console.WriteLine($"{"Performance Status:",-24}{performanceStatus}");
 }
