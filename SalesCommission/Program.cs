@@ -111,21 +111,28 @@ if (isValid)
 
     Console.WriteLine($"{"Employee Name:",-24}{employeeName}");
     Console.WriteLine($"{"Basic Salary:",-24}{basicSalary:N2} EGP");
-    Console.WriteLine();
+
+    Console.WriteLine("--------------------------------------------");
+
     Console.WriteLine($"{"Gross Sales:",-24}{grossSales:N2} EGP");
     Console.WriteLine($"{"Returned Products:",-24}{returnedProducts:N2} EGP");
     Console.WriteLine($"{"Net Sales:",-24}{netSales:N2} EGP");
     Console.WriteLine($"{"Monthly Target:",-24}{monthlyTarget:N2} EGP");
     Console.WriteLine($"{"Target Achievement:",-24}{targetAchievement:F2}%");
-    Console.WriteLine();
+
+    Console.WriteLine("--------------------------------------------");
+
     Console.WriteLine($"{"Return Rate:",-24}{returnRate:F2}%");
     Console.WriteLine($"{"Commission Rate:",-24}{commissionRate:P2}");
     Console.WriteLine($"{"Original Commission:",-24}{originalCommission:N2} EGP");
     Console.WriteLine($"{"Commission Deduction:",-24}{commissionDeduction:N2} EGP");
     Console.WriteLine($"{"Final Commission:",-24}{finalCommission:N2} EGP");
     Console.WriteLine($"{"Performance Bonus:",-24}{performanceBonus:N2} EGP");
-    Console.WriteLine();
+
+    Console.WriteLine("--------------------------------------------");
+
     Console.WriteLine($"{"Final Compensation:",-24}{finalCompensation:N2} EGP");
+
     string performanceStatus;
 
     if (targetAchievement >= OutstandingThreshold)
@@ -146,6 +153,7 @@ if (isValid)
     }
 
     Console.WriteLine($"{"Performance Status:",-24}{performanceStatus}");
+    Console.WriteLine("============================================");
 }
 else
 {
